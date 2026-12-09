@@ -103,10 +103,10 @@ Aplicación web académica orientada a la gestión farmacéutica.
 
 ## 🏆 Certificaciones
 
-- [**Artificial Intelligence Professional Certification (CAIPC®)**](https://certiprof.com/es/pages/artificial-intelligence-professional-certificate-caipc) — CertiProf.
-- [**Cybersecurity Awareness Professional Certification (CAPC™)**](https://certiprof.com/es/products/cybersecurity-awareness-english) — CertiProf.
-- [**Scrum Foundation Professional Certification (SFPC™)**](https://certiprof.com/products/scrum-certification-free-exam-sfpc) — CertiProf.
-- [**Streaming Analytics into BigQuery Skill Badge**](https://www.credly.com/org/google-cloud/badge/streaming-analytics-into-bigquery-skill-badge) — Google Cloud.
+- [**Artificial Intelligence Professional Certification (CAIPC®)**](https://www.credly.com/earner/earned/badge/2b3d9aba-2939-4d3f-8632-b2f57300970d) — CertiProf.
+- [**Cybersecurity Awareness Professional Certification (CAPC™)**](https://www.credly.com/earner/earned/badge/67e73aa5-c563-4257-aba1-eb583b788e53) — CertiProf.
+- [**Scrum Foundation Professional Certification (SFPC™)**](https://www.credly.com/earner/earned/badge/2594154a-bef5-4796-b07e-a3abfb07fae2) — CertiProf.
+- [**Streaming Analytics into BigQuery Skill Badge**](https://www.credly.com/earner/earned/badge/047e0263-217e-411c-8f5e-0b93089bf1f1) — Google Cloud.
 
 ---
 
