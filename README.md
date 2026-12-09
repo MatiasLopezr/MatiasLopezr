@@ -7,7 +7,7 @@
 
 Estudiante de Ingeniería en Informática en **Duoc UC**, interesado en desarrollo de software, backend, bases de datos e inteligencia artificial.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)]([https://www.linkedin.com/](https://www.linkedin.com/in/mat%C3%ADaslopezramirezfelipe/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mat%C3%ADaslopezramirezfelipe/)
 [![GitHub](https://img.shields.io/badge/GitHub-MatiasLopezr-181717?logo=github)](https://github.com/MatiasLopezr)
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:matiaslopezramirez2001@gmail.com)
 
@@ -113,7 +113,7 @@ Aplicación web académica orientada a la gestión farmacéutica.
 
 - **Email:** matiaslopezramirez2001@gmail.com
 - **GitHub:** [@MatiasLopezr](https://github.com/MatiasLopezr)
-- **LinkedIn:** [My LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/mat%C3%ADaslopezramirezfelipe/))
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/mat%C3%ADaslopezramirezfelipe/)
 
 ---
 
