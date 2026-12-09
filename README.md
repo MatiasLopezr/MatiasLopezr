@@ -101,11 +101,12 @@ Aplicación web académica orientada a la gestión farmacéutica.
 
 ---
 
-## 🏆 Certifications
+## 🏆 Certificaciones
 
-- Artificial Intelligence — CertiProf
-- Cybersecurity — CertiProf
-- Scrum Fundamentals — CertiProf
+- [**Artificial Intelligence Professional Certification (CAIPC®)**](https://certiprof.com/es/pages/artificial-intelligence-professional-certificate-caipc) — CertiProf.
+- [**Cybersecurity Awareness Professional Certification (CAPC™)**](https://certiprof.com/es/products/cybersecurity-awareness-english) — CertiProf.
+- [**Scrum Foundation Professional Certification (SFPC™)**](https://certiprof.com/products/scrum-certification-free-exam-sfpc) — CertiProf.
+- [**Streaming Analytics into BigQuery Skill Badge**](https://www.credly.com/org/google-cloud/badge/streaming-analytics-into-bigquery-skill-badge) — Google Cloud.
 
 ---
 
